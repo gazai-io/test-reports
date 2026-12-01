@@ -1,0 +1,1392 @@
+{
+  "config": {
+    "argv": [
+      "/home/gha-runner-3/actions-runner/_work/_tool/node/24.22.1/x64/bin/node",
+      "/home/gha-runner-3/actions-runner/_work/gazai/gazai/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project=chromium"
+    ],
+    "configFile": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/playwright.config.ts",
+    "rootDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 10,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/gazai-io/gazai/commit/5ea26270872ef1811a70279a82ae69c7be8720a3",
+        "commitHash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+        "buildHref": "https://github.com/gazai-io/gazai/actions/runs/46659817423"
+      },
+      "gitCommit": {
+        "shortHash": "5ea262708",
+        "hash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+        "subject": "Merge pull request #1981 from gazai-io/feat/auth-turnstile",
+        "body": "Merge pull request #1981 from gazai-io/feat/auth-turnstile\n\nfeat(auth): protect email registration and password login with Turnstile (TSK-5823)",
+        "author": {
+          "name": "katie5413",
+          "email": "katie87827@gmail.com",
+          "time": 1796132749000
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "time": 1796132749000
+        },
+        "branch": "develop"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/gazai-io/gazai/commit/5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "commitHash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "buildHref": "https://github.com/gazai-io/gazai/actions/runs/46659817423"
+          },
+          "gitCommit": {
+            "shortHash": "5ea262708",
+            "hash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "subject": "Merge pull request #1981 from gazai-io/feat/auth-turnstile",
+            "body": "Merge pull request #1981 from gazai-io/feat/auth-turnstile\n\nfeat(auth): protect email registration and password login with Turnstile (TSK-5823)",
+            "author": {
+              "name": "katie5413",
+              "email": "katie87827@gmail.com",
+              "time": 1796132749000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1796132749000
+            },
+            "branch": "develop"
+          },
+          "actualWorkers": 1
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth\\.setup\\.ts/"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/gazai-io/gazai/commit/5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "commitHash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "buildHref": "https://github.com/gazai-io/gazai/actions/runs/46659817423"
+          },
+          "gitCommit": {
+            "shortHash": "5ea262708",
+            "hash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "subject": "Merge pull request #1981 from gazai-io/feat/auth-turnstile",
+            "body": "Merge pull request #1981 from gazai-io/feat/auth-turnstile\n\nfeat(auth): protect email registration and password login with Turnstile (TSK-5823)",
+            "author": {
+              "name": "katie5413",
+              "email": "katie87827@gmail.com",
+              "time": 1796132749000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1796132749000
+            },
+            "branch": "develop"
+          },
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+        "testIgnore": [
+          "/tests\\/e2e\\/regression\\//"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/gazai-io/gazai/commit/5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "commitHash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "buildHref": "https://github.com/gazai-io/gazai/actions/runs/46659817423"
+          },
+          "gitCommit": {
+            "shortHash": "5ea262708",
+            "hash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "subject": "Merge pull request #1981 from gazai-io/feat/auth-turnstile",
+            "body": "Merge pull request #1981 from gazai-io/feat/auth-turnstile\n\nfeat(auth): protect email registration and password login with Turnstile (TSK-5823)",
+            "author": {
+              "name": "katie5413",
+              "email": "katie87827@gmail.com",
+              "time": 1796132749000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1796132749000
+            },
+            "branch": "develop"
+          },
+          "actualWorkers": 1
+        },
+        "id": "regression-setup",
+        "name": "regression-setup",
+        "testDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/tests\\/e2e\\/regression\\/regression\\.setup\\.ts/"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/gazai-io/gazai/commit/5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "commitHash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "buildHref": "https://github.com/gazai-io/gazai/actions/runs/46659817423"
+          },
+          "gitCommit": {
+            "shortHash": "5ea262708",
+            "hash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "subject": "Merge pull request #1981 from gazai-io/feat/auth-turnstile",
+            "body": "Merge pull request #1981 from gazai-io/feat/auth-turnstile\n\nfeat(auth): protect email registration and password login with Turnstile (TSK-5823)",
+            "author": {
+              "name": "katie5413",
+              "email": "katie87827@gmail.com",
+              "time": 1796132749000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1796132749000
+            },
+            "branch": "develop"
+          },
+          "actualWorkers": 1
+        },
+        "id": "regression",
+        "name": "regression",
+        "testDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/tests\\/e2e\\/regression\\/.*\\.spec\\.ts/"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/gazai-io/gazai/commit/5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "commitHash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "buildHref": "https://github.com/gazai-io/gazai/actions/runs/46659817423"
+          },
+          "gitCommit": {
+            "shortHash": "5ea262708",
+            "hash": "5ea26270872ef1811a70279a82ae69c7be8720a3",
+            "subject": "Merge pull request #1981 from gazai-io/feat/auth-turnstile",
+            "body": "Merge pull request #1981 from gazai-io/feat/auth-turnstile\n\nfeat(auth): protect email registration and password login with Turnstile (TSK-5823)",
+            "author": {
+              "name": "katie5413",
+              "email": "katie87827@gmail.com",
+              "time": 1796132749000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1796132749000
+            },
+            "branch": "develop"
+          },
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+        "snapshotDir": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "https://test.gazai.io",
+          "navigationTimeout": 30000,
+          "actionTimeout": 15000,
+          "launchOptions": {
+            "args": [
+              "--disable-dev-shm-usage",
+              "--disable-extensions",
+              "--disable-gpu",
+              "--no-sandbox",
+              "--disable-setuid-sandbox",
+              "--disable-background-timer-throttling",
+              "--disable-backgrounding-occluded-windows",
+              "--disable-renderer-backgrounding"
+            ]
+          },
+          "permissions": [
+            "clipboard-read",
+            "clipboard-write"
+          ],
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "storageState": ".auth/e2e-user.json"
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report",
+          "host": "0.0.0.0"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "playwright-report/test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth.setup.ts",
+      "file": "auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "authenticate",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 24959,
+                  "error": {
+                    "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-submit-button')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-sentry-element=\"Button\" data-testid=\"login-submit-button\" data-sentry-component=\"LoadingButton\" data-sentry-source-file=\"loading-button.tsx\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-azure bg-azure text-primary-foreground shadow-sm hove…>ログイン</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+                    "stack": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-submit-button')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-sentry-element=\"Button\" data-testid=\"login-submit-button\" data-sentry-component=\"LoadingButton\" data-sentry-source-file=\"loading-button.tsx\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-azure bg-azure text-primary-foreground shadow-sm hove…>ログイン</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithPage (/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts:60:22)\n    at /home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/auth.setup.ts:19:3",
+                    "location": {
+                      "file": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts",
+                      "column": 22,
+                      "line": 60
+                    },
+                    "snippet": "   at fixture.ts:60\n\n\u001b[0m \u001b[90m 58 |\u001b[39m\n \u001b[90m 59 |\u001b[39m   \u001b[36mconst\u001b[39m submitButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'login-submit-button'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 60 |\u001b[39m   \u001b[36mawait\u001b[39m submitButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 61 |\u001b[39m\n \u001b[90m 62 |\u001b[39m   \u001b[36mawait\u001b[39m expect(userProfileButton)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m15000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 63 |\u001b[39m }\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts",
+                        "column": 22,
+                        "line": 60
+                      },
+                      "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-submit-button')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-sentry-element=\"Button\" data-testid=\"login-submit-button\" data-sentry-component=\"LoadingButton\" data-sentry-source-file=\"loading-button.tsx\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-azure bg-azure text-primary-foreground shadow-sm hove…>ログイン</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n   at fixture.ts:60\n\n  58 |\n  59 |   const submitButton = page.getByTestId('login-submit-button');\n> 60 |   await submitButton.click();\n     |                      ^\n  61 |\n  62 |   await expect(userProfileButton).toBeVisible({ timeout: 15000 });\n  63 | }\n    at loginWithPage (/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts:60:22)\n    at /home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/auth.setup.ts:19:3"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "🚀 E2E Auth Setup: Logging in to save authentication state...\n"
+                    },
+                    {
+                      "text": "   Target: https://test.gazai.io\n"
+                    },
+                    {
+                      "text": "   User: e2e@gazai.io\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-01T13:56:31.517Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results/auth.setup.ts-authenticate-setup/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results/auth.setup.ts-authenticate-setup/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results/auth.setup.ts-authenticate-setup/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts",
+                    "column": 22,
+                    "line": 60
+                  }
+                },
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 22282,
+                  "error": {
+                    "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-submit-button')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-sentry-element=\"Button\" data-testid=\"login-submit-button\" data-sentry-component=\"LoadingButton\" data-sentry-source-file=\"loading-button.tsx\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-azure bg-azure text-primary-foreground shadow-sm hove…>ログイン</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+                    "stack": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-submit-button')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-sentry-element=\"Button\" data-testid=\"login-submit-button\" data-sentry-component=\"LoadingButton\" data-sentry-source-file=\"loading-button.tsx\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-azure bg-azure text-primary-foreground shadow-sm hove…>ログイン</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at loginWithPage (/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts:60:22)\n    at /home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/auth.setup.ts:19:3",
+                    "location": {
+                      "file": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts",
+                      "column": 22,
+                      "line": 60
+                    },
+                    "snippet": "   at fixture.ts:60\n\n\u001b[0m \u001b[90m 58 |\u001b[39m\n \u001b[90m 59 |\u001b[39m   \u001b[36mconst\u001b[39m submitButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'login-submit-button'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 60 |\u001b[39m   \u001b[36mawait\u001b[39m submitButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 61 |\u001b[39m\n \u001b[90m 62 |\u001b[39m   \u001b[36mawait\u001b[39m expect(userProfileButton)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m15000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 63 |\u001b[39m }\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts",
+                        "column": 22,
+                        "line": 60
+                      },
+                      "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-submit-button')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-sentry-element=\"Button\" data-testid=\"login-submit-button\" data-sentry-component=\"LoadingButton\" data-sentry-source-file=\"loading-button.tsx\" class=\"inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-azure bg-azure text-primary-foreground shadow-sm hove…>ログイン</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n   at fixture.ts:60\n\n  58 |\n  59 |   const submitButton = page.getByTestId('login-submit-button');\n> 60 |   await submitButton.click();\n     |                      ^\n  61 |\n  62 |   await expect(userProfileButton).toBeVisible({ timeout: 15000 });\n  63 | }\n    at loginWithPage (/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts:60:22)\n    at /home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/auth.setup.ts:19:3"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "🚀 E2E Auth Setup: Logging in to save authentication state...\n"
+                    },
+                    {
+                      "text": "   Target: https://test.gazai.io\n"
+                    },
+                    {
+                      "text": "   User: e2e@gazai.io\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-01T13:56:57.346Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results/auth.setup.ts-authenticate-setup-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results/auth.setup.ts-authenticate-setup-retry1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/test-results/auth.setup.ts-authenticate-setup-retry1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gha-runner-3/actions-runner/_work/gazai/gazai/tests/e2e/fixture.ts",
+                    "column": 22,
+                    "line": 60
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "17e3fe6f4d9d8bd79c6b-60f085b113a677673906",
+          "file": "auth.setup.ts",
+          "line": 14,
+          "column": 6
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-basic.spec.ts",
+      "file": "canvas/canvas-basic.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas 未登入測試",
+          "file": "canvas/canvas-basic.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "未登入時不能使用 Canvas 功能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "73589ae0195e21f692b3-231ef3e88ca4d4cea704",
+              "file": "canvas/canvas-basic.spec.ts",
+              "line": 7,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-creation.spec.ts",
+      "file": "canvas/canvas-creation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Journey #2: Canvas Creation",
+          "file": "canvas/canvas-creation.spec.ts",
+          "line": 15,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Creating Canvas",
+              "file": "canvas/canvas-creation.spec.ts",
+              "line": 36,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Should navigate to canvas page when clicking create new canvas",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "b249570ce7e22d46688f-b76f7e7d14141586d4e3",
+                  "file": "canvas/canvas-creation.spec.ts",
+                  "line": 37,
+                  "column": 9
+                },
+                {
+                  "title": "Should rename newly created canvas",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "b249570ce7e22d46688f-9ac56bcc2ea4d5e29896",
+                  "file": "canvas/canvas-creation.spec.ts",
+                  "line": 62,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-editor-controls.spec.ts",
+      "file": "canvas/canvas-editor-controls.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas editor controls",
+          "file": "canvas/canvas-editor-controls.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "shows the current editor shell and opens properties from the canvas name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4122789a1216a76fee7d-b54e9424f956cc727171",
+              "file": "canvas/canvas-editor-controls.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "accepts integer zoom input, clamps the maximum, and restores the value",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4122789a1216a76fee7d-47ff416e0eb3750eba52",
+              "file": "canvas/canvas-editor-controls.spec.ts",
+              "line": 32,
+              "column": 7
+            },
+            {
+              "title": "lists Fit All in shortcuts and collapses or expands the minimap",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4122789a1216a76fee7d-819546849c6074247b2a",
+              "file": "canvas/canvas-editor-controls.spec.ts",
+              "line": 52,
+              "column": 7
+            },
+            {
+              "title": "switches the editor theme and can restore the original theme",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4122789a1216a76fee7d-01fce41eb290e19d1743",
+              "file": "canvas/canvas-editor-controls.spec.ts",
+              "line": 73,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-gallery.spec.ts",
+      "file": "canvas/canvas-gallery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Journey #2: Canvas Gallery",
+          "file": "canvas/canvas-gallery.spec.ts",
+          "line": 15,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Navigate to Canvas Drafts Page",
+              "file": "canvas/canvas-gallery.spec.ts",
+              "line": 22,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Should navigate to canvas drafts page and see canvas gallery",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "deaa5cff5a649377a2a4-ceee89a727a9d6a808fe",
+                  "file": "canvas/canvas-gallery.spec.ts",
+                  "line": 23,
+                  "column": 9
+                },
+                {
+                  "title": "Should show create new canvas entry without canvas-count quota",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "deaa5cff5a649377a2a4-9d93f2a77b1c883ab1d1",
+                  "file": "canvas/canvas-gallery.spec.ts",
+                  "line": 40,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Renaming Canvases",
+              "file": "canvas/canvas-gallery.spec.ts",
+              "line": 52,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Should rename a canvas from gallery more-options",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "deaa5cff5a649377a2a4-62de6abf3a1cecf2889f",
+                  "file": "canvas/canvas-gallery.spec.ts",
+                  "line": 53,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Deleting Canvas",
+              "file": "canvas/canvas-gallery.spec.ts",
+              "line": 72,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Should delete a non-sample canvas and remove it from the gallery",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 90000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "deaa5cff5a649377a2a4-4897d31d7bf6dc89f9c1",
+                  "file": "canvas/canvas-gallery.spec.ts",
+                  "line": 73,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-layout.spec.ts",
+      "file": "canvas/canvas-layout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas Layout - No Global Navigation",
+          "file": "canvas/canvas-layout.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "canvas list shows global header; detail has no header or AppSidebar",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "380abb7e1b5c7152a3d8-81bd7566612bac1b26fb",
+              "file": "canvas/canvas-layout.spec.ts",
+              "line": 21,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-object-drawing.spec.ts",
+      "file": "canvas/canvas-object-drawing.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas drawing object",
+          "file": "canvas/canvas-object-drawing.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "creates a brush stroke and renders its path in the minimap",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "85ab3fffd069f28651bc-636e4a35b3670cf5fa48",
+              "file": "canvas/canvas-object-drawing.spec.ts",
+              "line": 5,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-object-panel.spec.ts",
+      "file": "canvas/canvas-object-panel.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas Panel 物件操作測試",
+          "file": "canvas/canvas-object-panel.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "可以建立新的 panel",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "98d107912f2c6a1752f9-3d52db283f93b4f4441f",
+              "file": "canvas/canvas-object-panel.spec.ts",
+              "line": 16,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-object-shape.spec.ts",
+      "file": "canvas/canvas-object-shape.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas Shape 物件操作測試",
+          "file": "canvas/canvas-object-shape.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "可以建立、移動與刪除 shape 物件",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2f5fb6adffaa126df267-714dad9aaafedf63c7a7",
+              "file": "canvas/canvas-object-shape.spec.ts",
+              "line": 20,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-object-speech.spec.ts",
+      "file": "canvas/canvas-object-speech.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas 文字物件操作測試",
+          "file": "canvas/canvas-object-speech.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "綜合測試：所有功能組合使用",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dcca6fd7c28e4bbb7850-af2110b188b81dc2d7d0",
+              "file": "canvas/canvas-object-speech.spec.ts",
+              "line": 20,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-object-text-v2.spec.ts",
+      "file": "canvas/canvas-object-text-v2.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas TextV2 物件操作測試",
+          "file": "canvas/canvas-object-text-v2.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "從工具列建立並編輯 TextV2 文字與字級",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1898f47ab8ffd456d255-9059595bf4aca4078205",
+              "file": "canvas/canvas-object-text-v2.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "使用 T 快捷鍵建立並複製貼上 TextV2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1898f47ab8ffd456d255-565ee6debaf11b59df55",
+              "file": "canvas/canvas-object-text-v2.spec.ts",
+              "line": 46,
+              "column": 7
+            },
+            {
+              "title": "撤銷、重做並刪除 TextV2 物件",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1898f47ab8ffd456d255-93a1ba19ff1cc431b027",
+              "file": "canvas/canvas-object-text-v2.spec.ts",
+              "line": 63,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "canvas/canvas-push-sidebar.spec.ts",
+      "file": "canvas/canvas-push-sidebar.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Canvas overlay sidebar and user menu",
+          "file": "canvas/canvas-push-sidebar.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "keeps the bottom bar visible while the layers overlay opens and closes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "158f3914c0e8ffe38d55-80b3e626de60ffe4ba6d",
+              "file": "canvas/canvas-push-sidebar.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "shows the balance and opens the user menu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "158f3914c0e8ffe38d55-2882648d962dec4e43c3",
+              "file": "canvas/canvas-push-sidebar.spec.ts",
+              "line": 44,
+              "column": 7
+            },
+            {
+              "title": "preserves the saved dark theme when changing language",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "158f3914c0e8ffe38d55-17a24adb6b85316f34f7",
+              "file": "canvas/canvas-push-sidebar.spec.ts",
+              "line": 54,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "frontend/dark-mode.spec.ts",
+      "file": "frontend/dark-mode.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Frontend dark mode",
+          "file": "frontend/dark-mode.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "uses the saved dark theme on a supported frontend route",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "a80c72a84e5175d589a9-1c64e2a177766016b9c4",
+              "file": "frontend/dark-mode.spec.ts",
+              "line": 8,
+              "column": 7
+            },
+            {
+              "title": "lets a guest switch directly between Light and Dark",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "a80c72a84e5175d589a9-c208a401ae2a8dc95e65",
+              "file": "frontend/dark-mode.spec.ts",
+              "line": 28,
+              "column": 7
+            },
+            {
+              "title": "renders the guest landing in the saved dark theme",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "a80c72a84e5175d589a9-7423782f659c281ce910",
+              "file": "frontend/dark-mode.spec.ts",
+              "line": 62,
+              "column": 7
+            },
+            {
+              "title": "follows the system theme on a guest first visit to the landing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "a80c72a84e5175d589a9-f6ccd1718f706cfc7da1",
+              "file": "frontend/dark-mode.spec.ts",
+              "line": 79,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Authenticated landing dark mode",
+          "file": "frontend/dark-mode.spec.ts",
+          "line": 97,
+          "column": 6,
+          "specs": [
+            {
+              "title": "renders signed-in content in the saved dark theme",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "a80c72a84e5175d589a9-4b3b2219c64bdc83f651",
+              "file": "frontend/dark-mode.spec.ts",
+              "line": 98,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "login/login-flow.spec.ts",
+      "file": "login/login-flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "登入流程測試",
+          "file": "login/login-flow.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "完整的登入流程 - 從首頁到登入成功",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9baefabce98ea24ee76d-87de03f1a3c1c8406c2f",
+              "file": "login/login-flow.spec.ts",
+              "line": 6,
+              "column": 7
+            },
+            {
+              "title": "登入彈窗顯示所有登入方式與 Email 表單",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9baefabce98ea24ee76d-edfc2f170c46305bad3e",
+              "file": "login/login-flow.spec.ts",
+              "line": 14,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "navigation/header-nav.spec.ts",
+      "file": "navigation/header-nav.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Header & floating nav visibility",
+          "file": "navigation/header-nav.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "未登入：顯示 Header、FloatingNav 與登入按鈕",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "60dd05fffe55f11c7f7e-93aba902a356f118b056",
+              "file": "navigation/header-nav.spec.ts",
+              "line": 14,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Header & floating nav authenticated visibility",
+          "file": "navigation/header-nav.spec.ts",
+          "line": 26,
+          "column": 6,
+          "specs": [
+            {
+              "title": "已登入：顯示使用者操作，不顯示登入按鈕",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "60dd05fffe55f11c7f7e-bad2a426b3d4cc957979",
+              "file": "navigation/header-nav.spec.ts",
+              "line": 27,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T13:56:31.288Z",
+    "duration": 48953.829999999994,
+    "expected": 0,
+    "skipped": 31,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
